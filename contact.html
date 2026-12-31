@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مطعم الزيتون، موقع مطعم فلسطيني تدريبي">
+    <title>الموقع والتواصل | مطعم الزيتون</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="header">
+    <div class="container header-inner">
+        <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">ز</span><span>مطعم الزيتون<small>نكهات من فلسطين</small></span></a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav">القائمة ☰</button>
+        <nav id="main-nav" aria-label="القائمة الرئيسية">
+            <a href="index.html">الرئيسية</a>
+<a href="catalog.html">قائمة الطعام</a>
+<a href="details.html">حجز طاولة</a>
+<a href="contact.html" class="active" aria-current="page">الموقع والتواصل</a>
+        </nav>
+        <a class="button header-cta" href="details.html">احجز طاولة</a>
+    </div>
+</header>
+<main id="main">
+
+<section class="container intro"><p class="breadcrumb"><a href="index.html">الرئيسية</a> / الموقع والتواصل</p><h1>الموقع والتواصل</h1><p>استفسار عن القائمة أو اقتراح؟ اكتب رسالتك هنا.</p></section>
+<section class="container form-layout">
+    <div class="side-card"><img src="images/restaurant.jpg" alt="مطعم الزيتون، صورة توضيحية" width="1536" height="1024"><div class="side-copy"><h2>معلومات الفرع</h2><div class="info-row"><span>الموقع الافتراضي</span><strong>الفرع الرئيسي — وسط المدينة</strong></div><div class="info-row"><span>ساعات العمل المقترحة</span><strong>10 صباحاً – 9 مساءً</strong></div><p class="note">المعلومات لأغراض التدريب وليست عنواناً حقيقياً. الرسائل لا تُرسل إلى خادم.</p></div></div>
+    <form id="contact-form" class="form-card" novalidate><h2>أرسل رسالة</h2>
+    <div class="field"><label for="name">الاسم الكامل</label><input id="name" name="name" type="text" required minlength="3" maxlength="100" autocomplete="name" placeholder="أدخل اسمك" aria-describedby="name-error"><small id="name-error" class="error"></small></div><div class="field"><label for="email">البريد الإلكتروني</label><input id="email" name="email" type="email" required maxlength="100" autocomplete="email" dir="ltr" placeholder="name@example.com" aria-describedby="email-error"><small id="email-error" class="error"></small></div>
+    <div class="field"><label for="subject">موضوع الرسالة</label><select id="subject" name="subject" required aria-describedby="subject-error"><option value="">اختر الموضوع</option><option>استفسار</option><option>اقتراح</option><option>طلب معلومات</option></select><small id="subject-error" class="error"></small></div>
+    <div class="field"><label for="message">الرسالة</label><textarea id="message" name="message" rows="5" minlength="5" maxlength="500" required aria-describedby="message-error" placeholder="اكتب رسالتك..."></textarea><small id="message-error" class="error"></small></div>
+    <button class="button full" type="submit">إرسال الرسالة التجريبية</button><p class="form-status success" role="status" hidden></p>
+    </form>
+</section>
+</main>
+<footer>
+    <div class="container footer-main">
+        <div><strong>مطعم الزيتون</strong><p>أطباق عربية طازجة ومقبلات متنوعة لكل العائلة.</p></div>
+        <nav aria-label="روابط التذييل"><a href="catalog.html">قائمة الطعام</a><a href="details.html">حجز طاولة</a><a href="contact.html">تواصل معنا</a></nav>
+        <div><strong>ساعات العمل المقترحة</strong><p>10 صباحاً – 9 مساءً</p></div>
+    </div>
+    <div class="container footer-bottom">مشروع تعليمي لمادة تصميم وإدارة ويب 1 — بيانات وأسعار توضيحية</div>
+</footer>
+<noscript><p class="noscript">فعّل JavaScript لتعمل التصفية والتحقق من النماذج.</p></noscript>
+</body>
+</html>
